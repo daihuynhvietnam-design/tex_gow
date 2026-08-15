@@ -4,270 +4,531 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>TEXGOW - Trang chủ</title>
+    <title>TEXGOW — Explore Beyond</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- BACKGROUND -->
+    <div class="space-bg"></div>
+    <div class="stars stars-a"></div>
+    <div class="stars stars-b"></div>
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+
     <!-- HEADER -->
     <header class="header">
 
-        <div class="container navbar">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="TEXGOW">
+            <span>TEXGOW</span>
+        </a>
 
-            <!-- LOGO -->
-            <a href="index.html" class="logo">
-                <img src="images/logo.png" alt="TEXGOW">
+        <nav class="nav">
+
+            <a href="#home" class="active">
+                Trang chủ
             </a>
 
-            <!-- MENU -->
-            <nav class="menu">
-                <a href="index.html" class="active">Trang chủ</a>
-                <a href="#">Sản phẩm</a>
-                <a href="#">Dịch vụ</a>
-                <a href="#">Giới thiệu</a>
-                <a href="#">Liên hệ</a>
-            </nav>
+            <a href="#explore">
+                Khám phá
+            </a>
 
-            <!-- ACCOUNT -->
-            <div class="account">
-                <a href="login.html" class="login-btn">
-                    Đăng nhập
-                </a>
+            <a href="#experience">
+                Trải nghiệm
+            </a>
 
-                <a href="register.html" class="register-btn">
-                    Đăng ký
-                </a>
-            </div>
+            <a href="#about">
+                Về TEXGOW
+            </a>
 
-            <!-- MOBILE MENU -->
-            <button class="menu-button" onclick="toggleMenu()">
-                ☰
-            </button>
+        </nav>
+
+        <div class="header-right">
+
+            <a href="login.html" class="login">
+                Đăng nhập
+            </a>
+
+            <a href="register.html" class="signup">
+                Đăng ký
+            </a>
 
         </div>
+
+        <button class="menu-btn">
+            ☰
+        </button>
 
     </header>
 
 
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="home">
 
-        <div class="container hero-content">
+        <div class="hero-left">
 
-            <div class="hero-text">
+            <div class="welcome">
+                <span class="pulse"></span>
 
-                <span class="small-title">
-                    CHÀO MỪNG ĐẾN VỚI TEXGOW
+                WELCOME TO TEXGOW
+
+                <span>✦</span>
+            </div>
+
+
+            <h1>
+
+                Khám phá
+                <br>
+
+                <span class="gradient-text">
+                    thế giới
                 </span>
 
-                <h1>
-                    Khám phá những
-                    <span>điều tuyệt vời</span>
-                    cùng TEXGOW
-                </h1>
+                theo cách
+                <br>
 
-                <p>
-                    Nền tảng hiện đại giúp bạn tìm kiếm,
-                    khám phá và sử dụng những dịch vụ phù hợp
-                    một cách nhanh chóng và dễ dàng.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#" class="main-btn">
-                        Khám phá ngay
-                    </a>
-
-                    <a href="#about" class="second-btn">
-                        Tìm hiểu thêm
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="hero-image">
-
-                <div class="image-card">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80"
-                        alt="TEXGOW"
-                    >
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FEATURES -->
-    <section class="features">
-
-        <div class="container">
-
-            <div class="section-title">
-
-                <span>VÌ SAO CHỌN TEXGOW?</span>
-
-                <h2>
-                    Mọi thứ bạn cần,
-                    <strong>ở một nơi</strong>
-                </h2>
-
-            </div>
-
-
-            <div class="feature-grid">
-
-                <div class="feature-card">
-
-                    <div class="icon">
-                        ⚡
-                    </div>
-
-                    <h3>
-                        Nhanh chóng
-                    </h3>
-
-                    <p>
-                        Thao tác đơn giản và tốc độ xử lý
-                        nhanh chóng.
-                    </p>
-
-                </div>
-
-
-                <div class="feature-card">
-
-                    <div class="icon">
-                        🔒
-                    </div>
-
-                    <h3>
-                        An toàn
-                    </h3>
-
-                    <p>
-                        Thông tin của bạn được bảo vệ
-                        và quản lý an toàn.
-                    </p>
-
-                </div>
-
-
-                <div class="feature-card">
-
-                    <div class="icon">
-                        ⭐
-                    </div>
-
-                    <h3>
-                        Chất lượng
-                    </h3>
-
-                    <p>
-                        Mang đến trải nghiệm tốt và
-                        tiện lợi cho người dùng.
-                    </p>
-
-                </div>
-
-
-                <div class="feature-card">
-
-                    <div class="icon">
-                        💬
-                    </div>
-
-                    <h3>
-                        Hỗ trợ
-                    </h3>
-
-                    <p>
-                        Luôn sẵn sàng hỗ trợ khi bạn
-                        cần giúp đỡ.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ABOUT -->
-    <section class="about" id="about">
-
-        <div class="container about-content">
-
-            <div class="about-image">
-
-                <img
-                    src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80"
-                    alt="TEXGOW"
-                >
-
-            </div>
-
-
-            <div class="about-text">
-
-                <span class="small-title">
-                    VỀ TEXGOW
+                <span class="outline-text">
+                    của riêng bạn.
                 </span>
 
-                <h2>
-                    Công nghệ đơn giản
-                    cho cuộc sống hiện đại
-                </h2>
+            </h1>
 
-                <p>
-                    TEXGOW được xây dựng với mục tiêu
-                    tạo ra một nền tảng dễ sử dụng,
-                    giao diện đẹp và tốc độ nhanh.
-                </p>
 
-                <p>
-                    Người dùng có thể dễ dàng tìm kiếm,
-                    lựa chọn và sử dụng các dịch vụ
-                    ngay trên một nền tảng.
-                </p>
+            <p class="hero-description">
 
-                <a href="#" class="main-btn">
-                    Khám phá TEXGOW
+                Những chuyến đi không chỉ là điểm đến.
+                Đó là những khoảnh khắc, những trải nghiệm
+                và những câu chuyện bạn sẽ nhớ mãi.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a href="#explore" class="main-btn">
+
+                    <span>
+                        Bắt đầu khám phá
+                    </span>
+
+                    <b>→</b>
+
+                </a>
+
+                <a href="register.html" class="second-btn">
+
+                    ✦ Tham gia TEXGOW
+
                 </a>
 
             </div>
 
+
+            <!-- QUICK STATS -->
+            <div class="quick-stats">
+
+                <div class="stat">
+
+                    <strong>
+                        500+
+                    </strong>
+
+                    <span>
+                        Điểm đến
+                    </span>
+
+                </div>
+
+
+                <div class="stat-line"></div>
+
+
+                <div class="stat">
+
+                    <strong>
+                        10K+
+                    </strong>
+
+                    <span>
+                        Thành viên
+                    </span>
+
+                </div>
+
+
+                <div class="stat-line"></div>
+
+
+                <div class="stat">
+
+                    <strong>
+                        4.9
+                    </strong>
+
+                    <span>
+                        Đánh giá ★
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- HERO VISUAL -->
+        <div class="hero-right">
+
+            <div class="planet-glow"></div>
+
+            <div class="planet-ring ring-one"></div>
+            <div class="planet-ring ring-two"></div>
+            <div class="planet-ring ring-three"></div>
+
+
+            <div class="planet">
+
+                <div class="planet-light"></div>
+
+                <div class="planet-crater crater-one"></div>
+                <div class="planet-crater crater-two"></div>
+                <div class="planet-crater crater-three"></div>
+
+                <div class="planet-core">
+                    ✦
+                </div>
+
+            </div>
+
+
+            <!-- FLOAT CARDS -->
+
+            <div class="float-card destination-card">
+
+                <div class="mini-icon">
+                    📍
+                </div>
+
+                <div>
+                    <small>
+                        Điểm đến nổi bật
+                    </small>
+
+                    <strong>
+                        Phú Quốc
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <div class="float-card rating-card">
+
+                <div class="rating-star">
+                    ★
+                </div>
+
+                <div>
+                    <strong>
+                        4.9/5
+                    </strong>
+
+                    <small>
+                        2.4K đánh giá
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="float-card travel-card">
+
+                ✈️
+
+                <div>
+                    <small>
+                        Hành trình
+                    </small>
+
+                    <strong>
+                        Ready to go
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <!-- ORBIT DOTS -->
+
+            <span class="orbit-dot dot-one"></span>
+            <span class="orbit-dot dot-two"></span>
+            <span class="orbit-dot dot-three"></span>
+
         </div>
 
     </section>
 
 
-    <!-- CTA -->
-    <section class="cta">
+    <!-- DISCOVER -->
+    <section class="discover" id="explore">
 
-        <div class="container">
+        <div class="section-heading">
+
+            <div class="section-tag">
+                DISCOVER
+            </div>
 
             <h2>
-                Sẵn sàng bắt đầu?
+                Mở cánh cửa đến
+                <span>
+                    những điều tuyệt vời
+                </span>
             </h2>
 
             <p>
-                Tham gia TEXGOW ngay hôm nay.
+                Chọn một trải nghiệm và bắt đầu hành trình của bạn.
             </p>
 
-            <a href="register.html" class="cta-btn">
-                Tạo tài khoản
+        </div>
+
+
+        <div class="experience-grid">
+
+
+            <div class="experience-card large-card">
+
+                <div class="card-background beach"></div>
+
+                <div class="card-overlay"></div>
+
+                <div class="card-content">
+
+                    <div class="card-top">
+                        <span class="category">
+                            🏝️ DESTINATION
+                        </span>
+
+                        <span class="heart">
+                            ♡
+                        </span>
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Thiên đường biển
+                        </h3>
+
+                        <p>
+                            Khám phá những bãi biển
+                            tuyệt đẹp.
+                        </p>
+
+                        <a href="#">
+                            Khám phá →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="card-background hotel"></div>
+
+                <div class="card-overlay"></div>
+
+                <div class="card-content">
+
+                    <span class="category">
+                        🏨 STAY
+                    </span>
+
+                    <h3>
+                        Khách sạn
+                    </h3>
+
+                    <p>
+                        Nghỉ dưỡng theo phong cách
+                        của bạn.
+                    </p>
+
+                    <a href="#">
+                        Xem ngay →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-card">
+
+                <div class="card-background adventure"></div>
+
+                <div class="card-overlay"></div>
+
+                <div class="card-content">
+
+                    <span class="category">
+                        🚀 EXPERIENCE
+                    </span>
+
+                    <h3>
+                        Phiêu lưu
+                    </h3>
+
+                    <p>
+                        Những trải nghiệm
+                        khó quên.
+                    </p>
+
+                    <a href="#">
+                        Khám phá →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY TEXGOW -->
+    <section class="why" id="experience">
+
+        <div class="why-text">
+
+            <div class="section-tag">
+                WHY TEXGOW
+            </div>
+
+            <h2>
+                Không chỉ đi.
+                <span>
+                    Hãy trải nghiệm.
+                </span>
+            </h2>
+
+            <p>
+                TEXGOW giúp bạn tìm kiếm, lựa chọn và
+                lên kế hoạch cho những hành trình đáng nhớ
+                một cách đơn giản và hiện đại.
+            </p>
+
+            <a href="register.html" class="main-btn">
+                Khám phá TEXGOW →
+            </a>
+
+        </div>
+
+
+        <div class="why-features">
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    ✦
+                </div>
+
+                <div>
+
+                    <h3>
+                        Lựa chọn đa dạng
+                    </h3>
+
+                    <p>
+                        Hàng trăm điểm đến và
+                        trải nghiệm hấp dẫn.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    ⚡
+                </div>
+
+                <div>
+
+                    <h3>
+                        Đặt nhanh chóng
+                    </h3>
+
+                    <p>
+                        Giao diện đơn giản,
+                        thao tác dễ dàng.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="feature-icon">
+                    🛡️
+                </div>
+
+                <div>
+
+                    <h3>
+                        An tâm trải nghiệm
+                    </h3>
+
+                    <p>
+                        Thông tin rõ ràng,
+                        dịch vụ đáng tin cậy.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="final-cta" id="about">
+
+        <div class="cta-glow"></div>
+
+        <div class="cta-content">
+
+            <div class="section-tag">
+                YOUR JOURNEY STARTS HERE
+            </div>
+
+            <h2>
+                Thế giới đang
+                <span>
+                    chờ bạn.
+                </span>
+            </h2>
+
+            <p>
+                Tạo tài khoản miễn phí và bắt đầu
+                hành trình cùng TEXGOW ngay hôm nay.
+            </p>
+
+            <a href="register.html" class="main-btn">
+                Bắt đầu miễn phí →
             </a>
 
         </div>
@@ -278,66 +539,38 @@
     <!-- FOOTER -->
     <footer>
 
-        <div class="container footer-content">
+        <div class="footer-brand">
 
-            <div class="footer-brand">
+            <img
+                src="images/logo.png"
+                alt="TEXGOW"
+            >
 
-                <img src="images/logo.png" alt="TEXGOW">
-
-                <p>
-                    TEXGOW - Nền tảng hiện đại
-                    dành cho mọi người.
-                </p>
-
-            </div>
-
-
-            <div class="footer-column">
-
-                <h3>
-                    TEXGOW
-                </h3>
-
-                <a href="#">Trang chủ</a>
-                <a href="#">Giới thiệu</a>
-                <a href="#">Dịch vụ</a>
-
-            </div>
-
-
-            <div class="footer-column">
-
-                <h3>
-                    Hỗ trợ
-                </h3>
-
-                <a href="#">Trung tâm trợ giúp</a>
-                <a href="#">Liên hệ</a>
-                <a href="#">Điều khoản</a>
-
-            </div>
-
-
-            <div class="footer-column">
-
-                <h3>
-                    Theo dõi
-                </h3>
-
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="#">TikTok</a>
-
-            </div>
+            <strong>
+                TEXGOW
+            </strong>
 
         </div>
 
+        <div class="footer-links">
 
-        <div class="copyright">
+            <a href="#">
+                Điều khoản
+            </a>
 
-            © 2026 TEXGOW. All rights reserved.
+            <a href="#">
+                Chính sách
+            </a>
+
+            <a href="#">
+                Liên hệ
+            </a>
 
         </div>
+
+        <p>
+            © 2026 TEXGOW
+        </p>
 
     </footer>
 
